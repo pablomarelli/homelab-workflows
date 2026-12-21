@@ -17,6 +17,8 @@ jobs:
       fail-fast: false
       matrix:
         project:
+          - architecture-firm-manager-backend
+          - architecture-firm-manager-frontend
           - dev-portfolio
           - data-library
           - easy-media-share
