@@ -24,6 +24,7 @@ jobs:
           - easy-media-share
           - family-manager-backend
           - family-manager-frontend
+          - geolingo
           - workout-tracker
           # - finance
           # - home-assistant
